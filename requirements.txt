@@ -1,0 +1,19 @@
+# Streamlit
+streamlit==1.31.0
+
+# Database
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+
+# Google Cloud Storage
+google-cloud-storage==2.14.0
+google-auth==2.27.0
+
+# PDF Generation
+reportlab==4.0.9
+
+# Data Processing
+pandas==2.2.0
+
+# Utilities
+python-dotenv==1.0.1
